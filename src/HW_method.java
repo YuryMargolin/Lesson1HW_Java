@@ -31,7 +31,7 @@ public class HW_method {
         char resMaxChar = (char)(resMinChar-1);
 
         System.out.printf("""
-                        Min and max values of integer types:
+                        Min and max values of primitives (byte,int,short,char):
                         byte: minByte: %d, maxByte: %d
                         short: minShort: %d, maxShort: %d
                         int: minInt: %d, maxInt: %d
